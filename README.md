@@ -7,3 +7,8 @@ Fusarium head blight (FHB), caused by Fusarium fungi, is one of the most devasta
 
 
 
+Progress (To-do): 
+1. Improve detection algorithm (performance)
+2. Improve error detection
+3. Increase variability of dataset (generalisation)
+4. Multi ears
